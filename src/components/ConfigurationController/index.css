@@ -1,0 +1,16 @@
+/* Write your CSS here */
+.config-controller {
+  background-color: #334155;
+  color: #ffffff;
+  padding: 20px;
+}
+
+.config-heading {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.checkbox-container {
+  margin-bottom: 10px;
+}
